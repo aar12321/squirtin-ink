@@ -1,0 +1,37 @@
+{
+  "business": "Squirtin Ink",
+  "vertical": "tattoo",
+  "category": "Tattoo studio",
+  "city": "Homestead FL",
+  "slug": "squirtin-ink",
+  "art_direction": "Black ink shop with blood-red accent; bold display",
+  "theme_key": "black-blood",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#0D0D0D",
+    "paper": "#F4F2F0",
+    "accent": "#C41E3A",
+    "secondary": "#E8C547"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(786) 601-2316",
+    "address": "10 NE 3rd St, Homestead FL 33034",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
